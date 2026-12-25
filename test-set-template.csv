@@ -1,0 +1,7 @@
+id,question_type,question,expected_items,returned_items,partial_labeled,grade,notes
+Q1,list,"List all sites due for review this month (synthetic)","Site A;Site B;Site C;Site D","Site A;Site B;Site C;Site D",no,complete,Ground truth from structured source
+Q2,list,"List all sites due for review this month (synthetic)","Site A;Site B;Site C;Site D","Site A;Site B",no,partial_silent,Fail: subset presented as complete
+Q3,list,"List all overdue items (synthetic)","Item 1;Item 2;Item 3","Item 1;Item 2",yes,partial_labeled,Acceptable if labeling is prominent
+Q4,count,"How many items are overdue? (synthetic)","3","3",no,complete,Prefer structured query for counts
+Q5,list,"List items matching a filter with no matches (synthetic)","","",no,complete,Empty result must not be padded
+Q6,explain,"What does the policy say about review cadence? (synthetic)","cadence rule","cadence rule",no,complete,Retrieval-appropriate question
